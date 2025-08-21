@@ -1,0 +1,40 @@
+Step 1 – Core Exam (Mandatory)
+
+350-701 SCOR – Implementing and Operating Cisco Security Core Technologies
+Covers:
+
+Security concepts
+
+Network security
+
+Cloud security
+
+Content security
+
+Endpoint protection
+
+Secure network access, visibility & enforcement
+
+Step 2 – Choose ONE Concentration Exam
+
+Options:
+
+300-710 SNCF – Firewalls (Cisco Firepower)
+
+300-715 SISE – Cisco ISE (Identity Services Engine)
+
+300-720 SESA – Email Security
+
+300-725 SWSA – Web Security (WSA/Umbrella)
+
+300-730 SVPN – VPN Solutions
+
+300-735 SAUTO – Security Automation & Programming
+
+Other Key Points
+
+No formal prerequisites (recommended 3–5 yrs experience).
+
+Certification validity: 3 years.
+
+To recertify: pass exam again or earn continuing education credits.
